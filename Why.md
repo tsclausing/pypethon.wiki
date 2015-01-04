@@ -7,6 +7,6 @@ In the spirit of being [agile](http://agilemanifesto.org/), I'll say that "while
 * clear > correct
 * compact > complete
 
-You read that right: pypethon may be incorrect and incomplete, but I'll do my best to deliver on the other two points. It's a toy.
+You read that right: pypethon may be incorrect and incomplete, but I'll do my best to deliver on the other two points. It's a [toy](http://en.wikipedia.org/wiki/Toy_language).
 
 # Why ...?
