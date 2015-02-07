@@ -19,7 +19,6 @@ This is an "Intermediate" session. I'm not sure what that means, but you'll get 
 
 * somewhat proficient in Python (2 or 3)
 * new to and interested in compilers
-* reading this material before the session
 
 This session is probably **not** for you if you are:
 
